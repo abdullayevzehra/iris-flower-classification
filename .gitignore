@@ -1,15 +1,5 @@
-# Python
-__pycache__/
-*.pyc
+git remote add origin https://github.com/abdullayevzehra/iris-flower-classification.git
+git branch -M main
+git push -u origin main
 
-# Environments
-.venv/
-venv/
-env/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS
-.DS_Store
-Thumbs.db
+ 
